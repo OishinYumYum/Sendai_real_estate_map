@@ -39,7 +39,7 @@
     }).addTo(map);
 
     // 路線図（背景）データの読み込み
-    fetch('ArcGISpro/N0224_Railroad_Miyagi.geojson')
+    fetch('N0224_Railroad_Miyagi.geojson')
         .then(response => response.json())
         .then(data => {
             L.geoJSON(data, {
@@ -53,7 +53,7 @@
         .catch(error => console.error('路線図の読み込みに失敗しました:', error));
 
     // マーカー用データの読み込み
-    fetch('ArcGISpro/Station_Miyagi_realEstate_Dissolve.geojson')
+    fetch('Station_Miyagi_realEstate_Dissolve.geojson')
         .then(response => response.json())
         .then(data => {
             const bounds = [];
